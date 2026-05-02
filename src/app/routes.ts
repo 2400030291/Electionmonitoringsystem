@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import { LandingPage } from "./pages/LandingPage";
 import { Dashboard } from "./pages/Dashboard";
 import { PollingStations } from "./pages/PollingStations";
@@ -8,7 +8,7 @@ import { Reports } from "./pages/Reports";
 import { Root } from "./pages/Root";
 import { ErrorPage } from "./pages/ErrorPage";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     path: "/",
     Component: LandingPage,
